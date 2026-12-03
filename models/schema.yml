@@ -1,0 +1,22 @@
+version: 2
+
+seeds:
+  - name: stations
+    columns:
+      - name: station_id
+        data_tests:
+          - unique
+          - not_null
+
+models:
+  - name: station_status
+    columns:
+      - name: station_id
+        data_tests:
+          - unique
+          - not_null
+      - name: status
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['ok', 'empty', 'full']

@@ -1,0 +1,7 @@
+kraken_dbt_sample:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: target/kraken.duckdb
+      threads: 1

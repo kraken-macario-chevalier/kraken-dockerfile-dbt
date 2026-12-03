@@ -1,0 +1,12 @@
+name: kraken_dbt_sample
+version: "1.0.0"
+config-version: 2
+
+profile: kraken_dbt_sample
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+
+models:
+  kraken_dbt_sample:
+    +materialized: table
